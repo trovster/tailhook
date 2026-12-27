@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 695 178">
+<!-- The top of the italic I runs from x=206 to x=236. -->
+<g transform="translate(144 2) scale(1.203125)">
+  <path fill="#ff6023" d="M0 4h43l2 6H7Zm11 9h35l2 6H18Zm11 9h27l2 6H29ZM128 4H85l-2 6h38Zm-11 9H82l-2 6h30Zm-11 9H79l-2 6h22Z"/>
+  <path fill="#fffaf0" d="m64 0 4.4 11.5L81 12l-10 8 3.5 12L64 25l-10.5 7L57 20l-10-8 12.6-.5Z"/>
+</g>
+<g transform="translate(26 60) skewX(-12)" fill="#fffaf0" fill-rule="evenodd">
+<path d="M0 0H93V24H65V116H35V24H0Z"/>
+<path d="M104 0H150L172 116H140L137 93H113L110 116H80ZM116 71H134L126 21Z"/>
+<path d="M180 0H210V116H180ZM220 0H250V92H285V116H220Z"/>
+<path d="M294 0H324V44H346V0H376V116H346V69H324V116H294Z"/>
+<path id="o" d="M402 0H454L469 15V101L454 116H402L387 101V15ZM420 23L417 26V90L420 93H436L439 90V26L436 23Z"/>
+<use href="#o" x="93"/>
+<path d="M573 0H603V46L628 0H661L627 53L661 116H626L606 74L603 80V116H573Z"/>
+</g></svg>
